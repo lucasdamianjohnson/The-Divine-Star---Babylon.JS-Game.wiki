@@ -1,0 +1,1 @@
+Handles the spell menu. 
