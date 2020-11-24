@@ -1,0 +1,1 @@
+Handles the display of impact messages for the battle encounters. 
