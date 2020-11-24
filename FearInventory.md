@@ -1,0 +1,1 @@
+Handles the inventory of stores fear types. 
