@@ -1,0 +1,1 @@
+Generators the data for the team for the battle encounters. 
