@@ -1,0 +1,1 @@
+The individual team member object. 
