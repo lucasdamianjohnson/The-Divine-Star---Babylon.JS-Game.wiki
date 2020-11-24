@@ -1,0 +1,1 @@
+Handles the calculations for battle encounters. 
