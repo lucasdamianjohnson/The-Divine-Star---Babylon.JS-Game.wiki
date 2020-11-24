@@ -1,0 +1,1 @@
+Handles the casting of spells from the team. 
