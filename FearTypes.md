@@ -1,0 +1,1 @@
+Handles the creations of FearOrbs and enemies for the battle encounters. 
