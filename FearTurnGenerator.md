@@ -1,0 +1,1 @@
+Generates the turn data for the enemy types in the battle encounters. 
