@@ -52,22 +52,28 @@ Returns the PlayerActions object.
 
 Returns the position of the players hitbox.
 
-**getAnim()**
+**_getAnim()**
 
-Returns the position of the players hitbox.
+This is an internal function used to get the animation for the player model.  
 
 ### Functions
 **isReady()**
+Returns true if the player mesh is loaded. 
 
 **setCameraOnPlayer()**
+Sets up the camera.
 
 **playerBeforeRender()**
+This function is called in the render loop of the game. It handles the player's physics and object detection. 
 
 **playerMove()**
+This function is called in the rendered loop and handles the player's input and movement. 
 
 **addControls()**
+This function sets up the controls for the player. 
 
 **_attatchRays()**
+This is an internal function that attatchs ray cast to the player model. 
 
 
 
