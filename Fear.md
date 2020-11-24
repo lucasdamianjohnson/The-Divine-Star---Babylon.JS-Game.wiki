@@ -1,0 +1,1 @@
+Handles the enemies in the battle encounters. 
