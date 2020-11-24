@@ -1,0 +1,1 @@
+Handles the team model object for the battle scenes. 
