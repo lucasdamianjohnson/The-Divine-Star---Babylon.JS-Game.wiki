@@ -1,0 +1,1 @@
+Handles the behavior and looks of the enemy encounter orbs. 
